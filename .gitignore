@@ -1,0 +1,18 @@
+# Node
+node_modules/
+build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.sqlite3
+
+# ML Models
+models/*.joblib
+models/*.pkl
+
+# OS
+.DS_Store
