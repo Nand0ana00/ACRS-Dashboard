@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+xgboost
+shap
+sqlalchemy
+psycopg2-binary
+tensorflow  # If using Autoencoder
+keras       # If using Autoencoder
